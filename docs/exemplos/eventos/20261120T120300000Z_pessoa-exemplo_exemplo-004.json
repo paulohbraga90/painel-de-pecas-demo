@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "id": "exemplo-004",
+  "quando": "2026-11-20T12:03:00.000Z",
+  "ordem": "2026-11-20T12:03:00.000Z",
+  "usuario": "Pessoa Exemplo",
+  "tipo": "veiculo.editar",
+  "dados": {
+    "veiculoId": "veiculo-1",
+    "campos": {
+      "modelo": "MODELO FICTÍCIO 2020"
+    }
+  },
+  "antes": {
+    "veiculo-1": {
+      "modelo": "MODELO FICTÍCIO"
+    }
+  }
+}

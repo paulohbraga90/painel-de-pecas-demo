@@ -1,0 +1,51 @@
+{
+  "v": 1,
+  "id": "exemplo-019",
+  "quando": "2026-11-20T12:18:00.000Z",
+  "ordem": "2026-11-20T12:18:00.000Z",
+  "usuario": "Pessoa Exemplo",
+  "tipo": "orcamento.complementar",
+  "dados": {
+    "veiculoId": "veiculo-1",
+    "base": [
+      "peca-1",
+      "peca-2",
+      "peca-3",
+      "peca-4"
+    ],
+    "pecas": [
+      {
+        "id": "peca-5",
+        "quantidade": 1,
+        "codigo": "EX-5",
+        "nome": "PARACHOQUE",
+        "complemento": "",
+        "orig": {
+          "codigo": "EX-5",
+          "nome": "PARACHOQUE"
+        }
+      }
+    ],
+    "pecasOficina": [],
+    "trocaram": [],
+    "atualizacoes": [
+      {
+        "pecaId": "peca-1",
+        "campos": {
+          "preco": 80000,
+          "precoOrcamento": 80000
+        }
+      }
+    ],
+    "removidas": []
+  },
+  "antes": {
+    "veiculo-1": {
+      "pecasOficina": []
+    },
+    "peca-1": {
+      "preco": null,
+      "fornecimento": "associacao"
+    }
+  }
+}

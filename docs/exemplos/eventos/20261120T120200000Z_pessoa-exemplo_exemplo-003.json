@@ -1,0 +1,56 @@
+{
+  "v": 1,
+  "id": "exemplo-003",
+  "quando": "2026-11-20T12:02:00.000Z",
+  "ordem": "2026-11-20T12:02:00.000Z",
+  "usuario": "Pessoa Exemplo",
+  "tipo": "veiculo.criar",
+  "dados": {
+    "veiculo": {
+      "id": "veiculo-1",
+      "placa": "AAA0A00",
+      "sinistro": "2026-00000",
+      "modelo": "MODELO FICTÍCIO",
+      "tipo": "carro",
+      "oficinaId": "oficina-1",
+      "pdf": null,
+      "pecasOficina": []
+    },
+    "pecas": [
+      {
+        "id": "peca-1",
+        "quantidade": 1,
+        "codigo": "EX-1",
+        "nome": "CAPÔ",
+        "complemento": "",
+        "orig": {
+          "codigo": "EX-1",
+          "nome": "CAPÔ"
+        }
+      },
+      {
+        "id": "peca-2",
+        "quantidade": 1,
+        "codigo": "EX-2",
+        "nome": "FAROL",
+        "complemento": "",
+        "orig": {
+          "codigo": "EX-2",
+          "nome": "FAROL"
+        }
+      },
+      {
+        "id": "peca-3",
+        "quantidade": 1,
+        "codigo": "EX-3",
+        "nome": "GRADE",
+        "complemento": "",
+        "orig": {
+          "codigo": "EX-3",
+          "nome": "GRADE"
+        }
+      }
+    ]
+  },
+  "antes": {}
+}

@@ -1,0 +1,26 @@
+{
+  "v": 1,
+  "id": "exemplo-014",
+  "quando": "2026-11-20T12:13:00.000Z",
+  "ordem": "2026-11-20T12:13:00.000Z",
+  "usuario": "Pessoa Exemplo",
+  "tipo": "pecas.voltar",
+  "dados": {
+    "itens": [
+      {
+        "pecaId": "peca-1",
+        "destino": "nfPendente"
+      }
+    ]
+  },
+  "antes": {
+    "peca-1": {
+      "status": "nf",
+      "dataPedido": "2026-11-20",
+      "prazo": "2026-11-24",
+      "dataEntrega": "2026-11-23",
+      "dataNF": "2026-11-24"
+    }
+  },
+  "motivo": "NF lançada por engano"
+}

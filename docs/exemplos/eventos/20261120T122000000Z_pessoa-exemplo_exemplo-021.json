@@ -1,0 +1,22 @@
+{
+  "v": 1,
+  "id": "exemplo-021",
+  "quando": "2026-11-20T12:20:00.000Z",
+  "ordem": "2026-11-20T12:20:00.000Z",
+  "usuario": "Pessoa Exemplo",
+  "tipo": "veiculo.reabrir",
+  "dados": {
+    "veiculoId": "veiculo-1"
+  },
+  "antes": {
+    "veiculo-1": {
+      "encerrado": {
+        "categoria": "acordo",
+        "motivo": "Exemplo de acordo",
+        "em": "2026-11-20",
+        "por": "Pessoa Exemplo"
+      }
+    }
+  },
+  "motivo": "Acordo não confirmado"
+}

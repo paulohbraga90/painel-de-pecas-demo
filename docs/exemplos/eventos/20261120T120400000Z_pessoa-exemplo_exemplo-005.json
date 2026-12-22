@@ -1,0 +1,22 @@
+{
+  "v": 1,
+  "id": "exemplo-005",
+  "quando": "2026-11-20T12:04:00.000Z",
+  "ordem": "2026-11-20T12:04:00.000Z",
+  "usuario": "Pessoa Exemplo",
+  "tipo": "pecas.adicionar",
+  "dados": {
+    "veiculoId": "veiculo-1",
+    "pecas": [
+      {
+        "id": "peca-4",
+        "quantidade": 1,
+        "codigo": "EX-4",
+        "nome": "EMBLEMA",
+        "complemento": "",
+        "manual": true
+      }
+    ]
+  },
+  "antes": {}
+}

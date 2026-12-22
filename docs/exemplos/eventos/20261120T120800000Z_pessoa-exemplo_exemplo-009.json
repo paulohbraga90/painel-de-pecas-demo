@@ -1,0 +1,28 @@
+{
+  "v": 1,
+  "id": "exemplo-009",
+  "quando": "2026-11-20T12:08:00.000Z",
+  "ordem": "2026-11-20T12:08:00.000Z",
+  "usuario": "Pessoa Exemplo",
+  "tipo": "pecas.pedir",
+  "dados": {
+    "pecaIds": [
+      "peca-1",
+      "peca-2"
+    ],
+    "dataPedido": "2026-11-20",
+    "prazo": "2026-11-24"
+  },
+  "antes": {
+    "peca-1": {
+      "status": "aguardando",
+      "dataPedido": null,
+      "prazo": null
+    },
+    "peca-2": {
+      "status": "aguardando",
+      "dataPedido": null,
+      "prazo": null
+    }
+  }
+}

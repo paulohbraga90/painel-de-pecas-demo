@@ -1,0 +1,6 @@
+# Finais de linha iguais em qualquer máquina
+* text=auto eol=lf
+*.png binary
+*.pdf binary
+# Biblioteca de terceiros: guardada exatamente como veio
+app/vendor/* -text

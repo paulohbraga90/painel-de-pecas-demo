@@ -1,0 +1,21 @@
+{
+  "v": 1,
+  "id": "exemplo-010",
+  "quando": "2026-11-20T12:09:00.000Z",
+  "ordem": "2026-11-20T12:09:00.000Z",
+  "usuario": "Pessoa Exemplo",
+  "tipo": "pecas.datas",
+  "dados": {
+    "pecaIds": [
+      "peca-2"
+    ],
+    "campos": {
+      "prazo": "2026-11-30"
+    }
+  },
+  "antes": {
+    "peca-2": {
+      "prazo": "2026-11-24"
+    }
+  }
+}

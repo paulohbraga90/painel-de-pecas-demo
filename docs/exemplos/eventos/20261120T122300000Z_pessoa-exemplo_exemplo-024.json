@@ -1,0 +1,38 @@
+{
+  "v": 1,
+  "id": "exemplo-024",
+  "quando": "2026-11-20T12:23:00.000Z",
+  "ordem": "2026-11-20T12:23:00.000Z",
+  "usuario": "Pessoa Exemplo",
+  "tipo": "cotacao.aplicar",
+  "dados": {
+    "veiculoId": "veiculo-1",
+    "base": [
+      "peca-1",
+      "peca-2",
+      "peca-3",
+      "peca-4",
+      "peca-5"
+    ],
+    "itens": [
+      {
+        "pecaId": "peca-2",
+        "de": {
+          "preco": null,
+          "fornecedor": ""
+        },
+        "preco": 25000,
+        "fornecedor": "Fornecedor Exemplo"
+      }
+    ],
+    "oficina": [],
+    "novas": []
+  },
+  "antes": {
+    "peca-2": {
+      "preco": null,
+      "fornecedor": "",
+      "fornecimento": "associacao"
+    }
+  }
+}

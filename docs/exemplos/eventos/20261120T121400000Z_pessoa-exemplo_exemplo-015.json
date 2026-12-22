@@ -1,0 +1,20 @@
+{
+  "v": 1,
+  "id": "exemplo-015",
+  "quando": "2026-11-20T12:14:00.000Z",
+  "ordem": "2026-11-20T12:14:00.000Z",
+  "usuario": "Pessoa Exemplo",
+  "tipo": "pecas.nf",
+  "dados": {
+    "pecaIds": [
+      "peca-1"
+    ],
+    "data": "2026-11-25"
+  },
+  "antes": {
+    "peca-1": {
+      "status": "nfPendente",
+      "dataNF": null
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "id": "exemplo-016",
+  "quando": "2026-11-20T12:15:00.000Z",
+  "ordem": "2026-11-20T12:15:00.000Z",
+  "usuario": "Pessoa Exemplo",
+  "tipo": "pecas.cancelar",
+  "dados": {
+    "pecaIds": [
+      "peca-3"
+    ]
+  },
+  "antes": {
+    "peca-3": {
+      "status": "aguardando"
+    }
+  },
+  "motivo": "Peça reaproveitada"
+}

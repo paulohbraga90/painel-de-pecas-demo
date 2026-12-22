@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "id": "exemplo-006",
+  "quando": "2026-11-20T12:05:00.000Z",
+  "ordem": "2026-11-20T12:05:00.000Z",
+  "usuario": "Pessoa Exemplo",
+  "tipo": "peca.editar",
+  "dados": {
+    "pecaId": "peca-4",
+    "campos": {
+      "quantidade": 2
+    }
+  },
+  "antes": {
+    "peca-4": {
+      "quantidade": 1
+    }
+  }
+}

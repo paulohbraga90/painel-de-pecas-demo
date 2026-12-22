@@ -1,0 +1,17 @@
+# Dados reais nunca vão para o repositório
+*.pdf
+*.xlsx
+*.xls
+*.csv
+alteracoes/
+orcamentos/
+Cilia/
+
+# Locais
+.superpowers/
+.claude/
+.impeccable/
+.gstack/
+.env
+Thumbs.db
+desktop.ini

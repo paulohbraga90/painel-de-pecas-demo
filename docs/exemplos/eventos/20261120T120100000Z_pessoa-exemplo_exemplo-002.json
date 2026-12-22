@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "exemplo-002",
+  "quando": "2026-11-20T12:01:00.000Z",
+  "ordem": "2026-11-20T12:01:00.000Z",
+  "usuario": "Pessoa Exemplo",
+  "tipo": "feriado.salvar",
+  "dados": {
+    "feriado": {
+      "data": "2026-12-08",
+      "nome": "Feriado local de exemplo",
+      "ativo": true
+    }
+  },
+  "antes": {}
+}
